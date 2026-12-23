@@ -5,6 +5,13 @@
 
 TicketCatch는 공연을 찾고, 회차별 좌석 배치도에서 원하는 자리를 골라 예매하는 웹 서비스입니다.
 
+## 팀원 소개
+
+| [<img src="https://avatars.githubusercontent.com/u/83275495?v=4" width="88" alt="신동준">](https://github.com/Shin-Dong-Jun) | [<img src="https://avatars.githubusercontent.com/u/94896373?v=4" width="88" alt="신승경">](https://github.com/tmdrud0) |
+| :---: | :---: |
+| **신동준** · [@Shin-Dong-Jun](https://github.com/Shin-Dong-Jun) | **신승경** · [@tmdrud0](https://github.com/tmdrud0) |
+| 회원 인증과 소셜 로그인<br>KOPIS 공연 데이터 수집 및 검색<br>Redis 대기열과 회차별 입장 제어<br>예매 화면과 마이티켓 API 연동 | 좌석 선점과 만료 처리<br>토스페이먼츠 결제·취소·환불 처리<br>AI를 활용한 자연어 예매 조건 분석<br>조건에 맞는 좌석 탐색과 선점 재시도 |
+
 ## 주요 기능
 
 | 기능 | 이용 방법 |
